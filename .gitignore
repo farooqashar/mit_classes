@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local database (production uses DATABASE_URL)
+db.sqlite3
+
+# Local settings and secrets
+.env
+
+# Editors and OS
+.idea/
+.DS_Store
